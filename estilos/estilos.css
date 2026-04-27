@@ -1,0 +1,196 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Helvetica", sans-serif;
+  background-color: black;
+  color: white;
+}
+.logo {
+  font-size: 20px;
+  letter-spacing: 5px;
+  color: #fff;
+  border: 4px solid #ff8c00;
+  padding: 10px 20px;
+}
+.bandera-icon {
+  height: 30px;
+  width: auto;
+  display: block;
+}
+.barra-navegacion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #1a1a1a;
+}
+.menu {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.icono-menu {
+  display: none;
+}
+.menu li {
+  margin-left: 20px;
+}
+.menu a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+.encabezado {
+  padding: 150px 20px;
+  text-align: center;
+  background-image: url("../imagenes/fondo.jpg");
+  background-size: cover;
+  background-position: center;
+  border-bottom: 5px solid #ff8c00;
+}
+button {
+  background-color: #ff8c00;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+section {
+  padding: 40px 20px;
+  text-align: center;
+}
+.seccion-intro p {
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+.contenedor-artistas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+.tarjeta-artista {
+  width: 200px;
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  margin: 10px;
+}
+.tarjeta-artista img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+.enlace-ver-mas {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 25px;
+  background-color: transparent;
+  border: 2px solid #ff8c00;
+  color: #ff8c00;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+.contenedor-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+.foto-galeria {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border: 2px solid #ff8c00;
+  margin: 8px;
+}
+.contenedor-horario {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.columna-dia {
+  width: 250px;
+  padding: 10px;
+  border-right: 2px solid #ff8c00;
+  margin: 10px;
+}
+.columna-dia:last-child {
+  border-right: none;
+}
+.slot {
+  border-bottom: 1px solid #333;
+  padding: 10px 0;
+  color: #ccc;
+}
+.tarjeta {
+  width: 220px;
+  padding: 20px;
+  background-color: #1a1a1a;
+  border: 1px solid #444;
+  margin: 8px;
+}
+.tarjeta.vip {
+  border: 2px solid #ff8c00;
+}
+.pie-pagina {
+  text-align: center;
+  padding: 40px;
+  background-color: #111;
+  border-top: 1px solid #ff8c00;
+}
+
+@media (max-width: 768px) {
+  .barra-navegacion {
+    padding: 20px 10px;
+  }
+  .logo-y-menu {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .icono-menu {
+    display: block;
+    background: none;
+    border: 2px solid white;
+    color: white;
+    font-size: 24px;
+    padding: 5px 10px;
+    cursor: default;
+    margin: 0;
+  }
+  .menu {
+    display: none;
+  }
+  .columna-dia {
+    width: 90%;
+    border-right: none;
+    border-bottom: 2px solid #ff8c00;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+  }
+  .tarjeta {
+    width: 90%;
+    margin: 10px auto;
+  }
+  .foto-galeria {
+    width: 90%;
+    margin: 8px auto;
+  }
+}
+
+@media (min-width: 769px) {
+  .icono-menu {
+    display: none;
+  }
+  .menu {
+    display: flex;
+  }
+}
