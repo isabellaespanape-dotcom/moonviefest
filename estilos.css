@@ -1,0 +1,388 @@
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #1c1c1c;
+  color: white;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+nav {
+  background-color: rgba(0, 0, 0, 0.85);
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+}
+
+nav .logo {
+  font-size: 20px;
+  font-weight: 900;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 30px;
+}
+
+nav ul a {
+  font-size: 15px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+nav ul a:hover {
+  color: #5BB8F5;
+}
+
+#inicio {
+  background-image: url(imagenes/fondo\ 1.PNG);
+  background-size: cover;
+  background-position: center;
+  padding: 120px 20px 80px;
+  text-align: center;
+}
+
+#inicio .contenido {
+  background-color: rgba(0, 0, 0, 0.65);
+  padding: 50px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  border-radius: 12px;
+}
+
+.circulos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.circulos b {
+  background-color: rgba(91, 184, 245, 0.2);
+  border: 1.5px solid #5BB8F5;
+  color: white;
+  padding: 6px 18px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+#inicio h1 {
+  font-size: 80px;
+  font-weight: 900;
+  color: #5BB8F5;
+  text-shadow: 3px 3px 0px white;
+  margin: 0 0 10px;
+  line-height: 1;
+}
+
+#inicio p.subtitulo {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin: 0 0 5px;
+}
+
+#inicio p.aniversario {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #5BB8F5;
+  margin: 0 0 30px;
+}
+
+/* Estilos CSS (Flexbox para el 100% y Responsive) */
+.countdown-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%; /* Ocupa todo el contenedor */
+  max-width: 800px;
+  margin: 20px auto;
+  gap: 10px;
+}
+
+.countdown-item {
+  background: rgba(91, 184, 245, 0.1);
+  border: 1px solid #5BB8F5;
+  border-radius: 12px;
+  padding: 20px;
+  flex: 1; /* Hace que todos los cuadros crezcan equitativamente */
+  text-align: center;
+}
+
+.countdown-item span {
+  display: block;
+  font-size: clamp(1.5rem, 5vw, 3rem); /* Tamaño fluido según pantalla */
+  font-weight: 900;
+  color: #5BB8F5;
+}
+
+.countdown-item p {
+  margin: 5px 0 0;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: white;
+}
+
+/* Ajuste para móviles muy pequeños */
+@media (max-width: 480px) {
+  .countdown-container {
+    gap: 5px;
+  }
+  .countdown-item {
+    padding: 10px 5px;
+  }
+}
+.boton {
+  display: inline-block;
+  padding: 14px 32px;
+  border: 2px solid white;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: white;
+}
+
+.boton:hover {
+  background-color: #5BB8F5;
+  border-color: #5BB8F5;
+  color: #1c1c1c;
+}
+
+
+#evento {
+  background-image: url(imagenes/fondo\ 2.jpeg);
+  background-size: cover;
+  background-position: center;
+}
+
+#evento .titulo-seccion {
+  background-color: #2B4F72;
+  text-align: center;
+  padding: 20px;
+  font-size: 22px;
+  font-weight: 900;
+  color: #5BB8F5;
+  letter-spacing: 2px;
+}
+
+#evento .contenido {
+  background-color: rgba(10, 20, 40, 0.82);
+  text-align: center;
+  padding: 60px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+#evento h2 {
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin: 0 0 30px;
+  color: white;
+}
+
+#evento p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+#entradas {
+  background-image: url(imagenes/fondo\ 3.jpeg);
+  background-size: cover;
+  background-position: center;
+}
+
+#entradas .contenido {
+  background-color: rgba(0, 0, 0, 0.82);
+  padding: 70px 20px;
+  text-align: center;
+}
+
+#entradas h2 {
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin: 0 0 8px;
+}
+
+#entradas p.subtitulo-seccion {
+  color: #aaaaaa;
+  font-size: 15px;
+  margin: 0 0 40px;
+}
+
+.cuadros-contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto 40px;
+}
+
+.cuadros {
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(91, 184, 245, 0.3);
+  border-radius: 10px;
+  padding: 30px 25px;
+  width: 260px;
+  text-align: left;
+}
+.cuadros .etiqueta {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #5BB8F5;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.cuadros h3 {
+  font-size: 20px;
+  font-weight: 900;
+  margin: 0 0 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.cuadros ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cuadros ul li {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+  padding: 5px 0;
+}
+
+.boton-pago {
+  display: inline-block;
+  padding: 14px 36px;
+  background-color: #5BB8F5;
+  color: #1c1c1c;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.boton-pago:hover {
+  background-color: white;
+}
+
+#cronograma {
+  background-image: url(imagenes/fondo\ 4.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+#cronograma .contenido {
+  background-color: rgba(10, 20, 40, 0.88);
+  padding: 70px 20px;
+  text-align: center;
+}
+
+#cronograma h2 {
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  margin: 0 0 40px;
+}
+
+.dias {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.dia {
+  background-color: rgba(43, 79, 114, 0.5);
+  border: 1px solid rgba(91, 184, 245, 0.3);
+  border-radius: 10px;
+  width: 280px;
+  overflow: hidden;
+  text-align: left;
+}
+
+
+.dia .dia-fecha {
+  background-color: #2B4F72;
+  padding: 12px 18px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #5BB8F5;
+  text-transform: uppercase;
+}
+
+.dia .dia-nombre {
+  background-color: rgba(91, 184, 245, 0.1);
+  padding: 12px 18px;
+  font-size: 16px;
+  font-weight: 900;
+}
+
+.dia .peliculas {
+  padding: 16px 18px;
+}
+
+.pelicula {
+  margin-bottom: 12px;
+}
+
+.pelicula .hora {
+  font-size: 11px;
+  color: #5BB8F5;
+  font-weight: 700;
+}
+
+.pelicula .nombre {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px 20px;
+  }
+
+  nav ul {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  #inicio h1 {
+    font-size: 48px;
+  }
+
+  .cuadros,
+  .dia {
+    width: 90%;
+  }
+}
